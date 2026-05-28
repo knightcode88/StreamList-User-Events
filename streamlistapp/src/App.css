@@ -1,0 +1,122 @@
+body {
+  margin: 0;
+  background: #0d1117;
+  color: #e6edf3;
+  font-family: 'Inter', sans-serif;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: #161b22;
+}
+.left-links,
+.right-links {
+  display: flex;
+  gap: 1rem;
+}
+nav a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #8b949e;
+  text-decoration: none;
+  font-weight: 500;
+}
+nav a.active {
+  color: #58a6ff;
+}
+.container {
+  padding: 2rem;
+}
+input {
+  padding: 0 .5rem;
+  width: 250px;
+  height: 40px;
+  border-radius: 4px;
+  border: 1px solid #30363d;
+  background: #0d1117;
+  color: #e6edf3;
+  display: flex;
+  align-items: center;
+}
+button {
+  padding: 0 1rem;
+  margin-left: .5rem;
+  height: 40px;
+  background: #238636;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.icon-button {
+  background: none;
+  border: none;
+  margin-left: .5rem;
+  height: 40px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.stream-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 1.5rem;
+}
+.stream-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #161b22;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #30363d;
+}
+.stream-list li.completed span {
+  text-decoration: line-through;
+  opacity: .6;
+}
+.actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: 8px;
+  padding: 0;
+}
+.actions .material-symbols-outlined {
+  font-size: 22px;
+}
+.icon-add {
+  background: #2ea043;
+  color: #000;
+  padding: 6px;
+  border-radius: 4px;
+}
+.icon-delete {
+  background: #ff4d4d;
+  color: #000;
+  padding: 6px;
+  border-radius: 4px;
+}
+.icon-edit {
+  background: #58a6ff;
+  color: #000;
+  padding: 6px;
+  border-radius: 4px;
+}
+.icon-undo {
+  background: #e3b341;
+  color: #000;
+  padding: 6px;
+  border-radius: 4px;
+}
+button .material-symbols-outlined {
+  font-size: 20px;
+}
